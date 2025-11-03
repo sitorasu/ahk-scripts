@@ -3,12 +3,12 @@
 SendMode "Input"
 
 ; Emacsライクなキーバインド
-F13 & f::Send "{Right}"    ; Forward char
-F13 & b::Send "{Left}"     ; Backward char
-F13 & p::Send "{Up}"       ; Previous line
-F13 & n::Send "{Down}"     ; Next line
-F13 & a::Send "{Home}"     ; Beginning of line
-F13 & e::Send "{End}"      ; End of line
+F13 & f::Right
+F13 & b::Left     ; Backward char
+F13 & p::Up       ; Previous line
+F13 & n::Down     ; Next line
+F13 & a::Home     ; Beginning of line
+F13 & e::End      ; End of line
 F13 & d::Send "{Delete}"   ; Delete char
 F13 & h::Send "{Backspace}" ; Delete char backward
 F13 & k::SendInput "+{End}{Delete}" ; Kill lines
